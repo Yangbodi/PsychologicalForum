@@ -1,0 +1,29 @@
+:root {
+    /* 主色调：温暖的薰衣草紫色 */
+    --primary-color: #9B7EDE;
+    --primary-light: #B9A4E6;
+    --primary-dark: #7C5DD4;
+
+    /* 辅助色 */
+    --secondary-color: #FFB5A7;
+    /* 温暖的珊瑚粉 */
+    --success-color: #8FC1A9;
+    /* 柔和的绿色 */
+    --warning-color: #F7D08A;
+    /* 温暖的黄色 */
+    --danger-color: #FF8B94;
+    /* 柔和的红色 */
+
+    /* 中性色 */
+    --background-color: #F8F7FF;
+    /* 浅紫罗兰背景 */
+    --text-primary: #2C3E50;
+    /* 主要文字颜色 */
+    --text-secondary: #6C757D;
+    /* 次要文字颜色 */
+    --border-color: #E1E1E8;
+    /* 边框颜色 */
+
+    /* 阴影 */
+    --box-shadow: 0 2px 12px rgba(155, 126, 222, 0.1);
+}

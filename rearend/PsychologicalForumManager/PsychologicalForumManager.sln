@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PsychologicalForumManager.API", "PsychologicalForumManager.API\PsychologicalForumManager.API.csproj", "{D70A2324-4AEF-4188-B0B1-FF655AD3C229}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PsychologicalForumManager.Application", "PsychologicalForumManager.Application\PsychologicalForumManager.Application.csproj", "{01300C82-14F5-4100-95F6-068E80DD56EC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PsychologicalForumManager.Domain", "PsychologicalForumManager.Domain\PsychologicalForumManager.Domain.csproj", "{042C3A26-52CA-4584-8C3D-3F750BCFB154}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PsychologicalForumManager.Infrastructure", "PsychologicalForumManager.Infrastructure\PsychologicalForumManager.Infrastructure.csproj", "{3D03B237-3ABA-4C83-8EEE-D8D348E3714A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D70A2324-4AEF-4188-B0B1-FF655AD3C229}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D70A2324-4AEF-4188-B0B1-FF655AD3C229}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D70A2324-4AEF-4188-B0B1-FF655AD3C229}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D70A2324-4AEF-4188-B0B1-FF655AD3C229}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01300C82-14F5-4100-95F6-068E80DD56EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01300C82-14F5-4100-95F6-068E80DD56EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01300C82-14F5-4100-95F6-068E80DD56EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01300C82-14F5-4100-95F6-068E80DD56EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{042C3A26-52CA-4584-8C3D-3F750BCFB154}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{042C3A26-52CA-4584-8C3D-3F750BCFB154}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{042C3A26-52CA-4584-8C3D-3F750BCFB154}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{042C3A26-52CA-4584-8C3D-3F750BCFB154}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D03B237-3ABA-4C83-8EEE-D8D348E3714A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D03B237-3ABA-4C83-8EEE-D8D348E3714A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D03B237-3ABA-4C83-8EEE-D8D348E3714A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D03B237-3ABA-4C83-8EEE-D8D348E3714A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1D686ABD-1042-4E21-9032-9FE683D19369}
+	EndGlobalSection
+EndGlobal
